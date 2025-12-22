@@ -1,13 +1,13 @@
-package com.example.PreSigningService.kafka;
+package com.example.kafka;
 
 
-import com.example.PreSigningService.model.MetaData;
+import com.example.model.MetaData;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.kafka.annotation.KafkaListener;
-import org.springframework.stereotype.Service;
+import org.springframework.stereotype.Component;
 
-@Service
+@Component
 @RequiredArgsConstructor
 @Slf4j
 public class PreSigningUrlConsumer {
