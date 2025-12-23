@@ -40,6 +40,13 @@ spring:
       settings:
         web-allow-others: true
 
+minio:
+  url: http://minio:9000
+  access-key: minioadmin
+  secret-key: minioadmin
+  bucket: documents
+
+
 server:
   port: 8084
   address: 0.0.0.0
